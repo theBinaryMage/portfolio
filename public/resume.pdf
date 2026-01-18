@@ -1,0 +1,142 @@
+%PDF-1.4
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+
+2 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R]
+/Count 1
+>>
+endobj
+
+3 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/MediaBox [0 0 612 792]
+/Contents 4 0 R
+/Resources <<
+/ProcSet [/PDF /Text]
+/Font <<
+/F1 5 0 R
+>>
+>>
+>>
+endobj
+
+4 0 obj
+<<
+/Length 800
+>>
+stream
+BT
+/F1 24 Tf
+50 750 Td
+(ANURAG TYAGI) Tj
+0 -40 Td
+/F1 16 Tf
+(Backend Developer & Cloud Engineer) Tj
+0 -30 Td
+/F1 12 Tf
+(Email: your.email@example.com | Phone: +1 (XXX) XXX-XXXX) Tj
+0 -20 Td
+(LinkedIn: linkedin.com/in/yourprofile | GitHub: github.com/yourusername) Tj
+0 -40 Td
+/F1 14 Tf
+(PROFESSIONAL SUMMARY) Tj
+0 -20 Td
+/F1 10 Tf
+(Experienced backend developer with 5+ years of experience in designing and implementing) Tj
+0 -12 Td
+(scalable backend systems and cloud solutions. Proficient in multiple programming languages) Tj
+0 -12 Td
+(and cloud platforms. Passionate about creating robust, efficient, and secure applications.) Tj
+0 -30 Td
+/F1 14 Tf
+(SKILLS) Tj
+0 -20 Td
+/F1 10 Tf
+(• Programming Languages: JavaScript, Python, Java, Go) Tj
+0 -12 Td
+(• Backend Frameworks: Node.js, Express.js, Django, Spring Boot) Tj
+0 -12 Td
+(• Databases: MongoDB, PostgreSQL, MySQL, Redis) Tj
+0 -12 Td
+(• Cloud Platforms: AWS, Azure, GCP) Tj
+0 -12 Td
+(• DevOps: Docker, Kubernetes, CI/CD, Terraform) Tj
+0 -12 Td
+(• Other: REST APIs, GraphQL, Microservices, Git) Tj
+0 -30 Td
+/F1 14 Tf
+(EXPERIENCE) Tj
+0 -20 Td
+/F1 12 Tf
+(Senior Backend Developer) Tj
+0 -12 Td
+(Tech Company Name | 2021 - Present) Tj
+0 -15 Td
+/F1 10 Tf
+(• Designed and implemented scalable microservices architecture serving 1M+ users) Tj
+0 -12 Td
+(• Reduced API response time by 40% through optimization and caching strategies) Tj
+0 -12 Td
+(• Led migration to cloud-native architecture on AWS, reducing infrastructure costs by 30%) Tj
+0 -25 Td
+/F1 12 Tf
+(Backend Developer) Tj
+0 -12 Td
+(Another Tech Company | 2019 - 2021) Tj
+0 -15 Td
+/F1 10 Tf
+(• Developed RESTful APIs for mobile and web applications) Tj
+0 -12 Td
+(• Implemented real-time features using WebSocket and Redis) Tj
+0 -12 Td
+(• Collaborated with frontend teams to integrate APIs seamlessly) Tj
+0 -30 Td
+/F1 14 Tf
+(EDUCATION) Tj
+0 -20 Td
+/F1 12 Tf
+(Bachelor of Computer Science) Tj
+0 -12 Td
+(University Name | 2015 - 2019) Tj
+0 -15 Td
+/F1 10 Tf
+(• GPA: 3.8/4.0) Tj
+0 -12 Td
+(• Relevant Coursework: Data Structures, Algorithms, Database Systems, Cloud Computing) Tj
+ET
+endstream
+endobj
+
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+
+xref
+0 6
+0000000000 65535 f
+0000000009 00000 n
+0000000058 00000 n
+0000000115 00000 n
+0000000274 00000 n
+0000001075 00000 n
+trailer
+<<
+/Size 6
+/Root 1 0 R
+>>
+startxref
+1181
+%%EOF

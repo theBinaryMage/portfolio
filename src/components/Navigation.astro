@@ -1,0 +1,113 @@
+---
+---
+
+<nav 
+  class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-200"
+  aria-label="Main navigation"
+>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+      <a 
+        href="#main-content" 
+        class="text-xl font-bold text-gray-900 hover:text-primary-600 transition-colors focus:outline-none focus:ring-2 focus:ring-primary-300 focus:ring-offset-2 rounded px-2 py-1"
+        aria-label="Go to homepage"
+      >
+        Anurag
+      </a>
+      <ul class="hidden md:flex gap-6" role="list">
+        <li>
+          <a
+            href="#about"
+            class="text-gray-700 hover:text-primary-600 font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary-300 focus:ring-offset-2 rounded px-2 py-1"
+          >
+            About
+          </a>
+        </li>
+        <li>
+          <a
+            href="#resume"
+            class="text-gray-700 hover:text-primary-600 font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary-300 focus:ring-offset-2 rounded px-2 py-1"
+          >
+            Resume
+          </a>
+        </li>
+        <li>
+          <a
+            href="#projects"
+            class="text-gray-700 hover:text-primary-600 font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary-300 focus:ring-offset-2 rounded px-2 py-1"
+          >
+            Projects
+          </a>
+        </li>
+        <li>
+          <a
+            href="#contact"
+            class="text-gray-700 hover:text-primary-600 font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary-300 focus:ring-offset-2 rounded px-2 py-1"
+          >
+            Contact
+          </a>
+        </li>
+      </ul>
+      <button 
+        class="md:hidden p-2 text-gray-700 hover:text-primary-600 focus:outline-none focus:ring-2 focus:ring-primary-300 focus:ring-offset-2 rounded"
+        aria-label="Toggle mobile menu"
+        aria-expanded="false"
+        id="mobile-menu-button"
+      >
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </div>
+  <div 
+    class="md:hidden hidden border-t border-gray-200 bg-white"
+    id="mobile-menu"
+    role="menu"
+  >
+    <div class="px-4 py-4 space-y-3">
+      <a
+        href="#about"
+        class="block text-gray-700 hover:text-primary-600 font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary-300 focus:ring-offset-2 rounded px-2 py-1"
+        role="menuitem"
+      >
+        About
+      </a>
+      <a
+        href="#resume"
+        class="block text-gray-700 hover:text-primary-600 font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary-300 focus:ring-offset-2 rounded px-2 py-1"
+        role="menuitem"
+      >
+        Resume
+      </a>
+      <a
+        href="#projects"
+        class="block text-gray-700 hover:text-primary-600 font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary-300 focus:ring-offset-2 rounded px-2 py-1"
+        role="menuitem"
+      >
+        Projects
+      </a>
+      <a
+        href="#contact"
+        class="block text-gray-700 hover:text-primary-600 font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary-300 focus:ring-offset-2 rounded px-2 py-1"
+        role="menuitem"
+      >
+        Contact
+      </a>
+    </div>
+  </div>
+</nav>
+
+<script>
+  // Minimal JavaScript for mobile menu toggle
+  const menuButton = document.getElementById('mobile-menu-button');
+  const mobileMenu = document.getElementById('mobile-menu');
+  
+  if (menuButton && mobileMenu) {
+    menuButton.addEventListener('click', () => {
+      const isExpanded = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!isExpanded));
+      mobileMenu.classList.toggle('hidden');
+    });
+  }
+</script>
